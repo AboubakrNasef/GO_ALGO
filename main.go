@@ -1,14 +1,12 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+
+	rec "algo.net/recursive"
+)
 
 func main() {
-	x := fact(5)
-	fmt.Printf("hello %d", x) // Your code here
-}
-func fact(num int) int {
-	if num == 1 {
-		return 1
-	}
-	return num * fact(num-1)
+	x := rec.ReverseString("hello")
+	fmt.Printf("hello %s", x) // Your code here
 }
