@@ -7,6 +7,6 @@ import (
 )
 
 func main() {
-	x := rec.ReverseString("hello")
-	fmt.Printf("hello %s", x) // Your code here
+	x := rec.StaircasePaths(6)
+	fmt.Printf("hello %d", x) // Your code here
 }
