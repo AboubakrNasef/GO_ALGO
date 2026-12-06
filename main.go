@@ -1,12 +1,11 @@
 package main
 
 import (
-	"fmt"
-
 	rec "algo.net/recursive"
+	"github.com/domonda/go-pretty"
 )
 
 func main() {
-	x := rec.StaircasePaths(6)
-	fmt.Printf("hello %d", x) // Your code here
+	x := rec.StringAnagram("abcd")
+	pretty.Print(x)
 }
